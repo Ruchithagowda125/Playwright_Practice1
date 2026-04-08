@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3159","Create New User Using POM Sarah Smith","chromium","Thu Mar 26 21:47:38 IST 2026","passed","Thu Mar 26 21:47:41 IST 2026","New User Registration Test","RegistrationTest.spec.js","",""
+"","1845","Create New User Using POM Priya Sharma","chromium","Thu Mar 26 21:47:41 IST 2026","passed","Thu Mar 26 21:47:43 IST 2026","New User Registration Test","RegistrationTest.spec.js","",""
+"","3243","Create New User Using POM John Doe","chromium","Thu Mar 26 21:47:38 IST 2026","passed","Thu Mar 26 21:47:41 IST 2026","New User Registration Test","RegistrationTest.spec.js","",""
+"","2000","Create New User Using POM Rajesh Kumar","chromium","Thu Mar 26 21:47:41 IST 2026","passed","Thu Mar 26 21:47:43 IST 2026","New User Registration Test","RegistrationTest.spec.js","",""
+"","1956","Login To Application With Valid Credentials","chromium","Thu Mar 26 21:47:38 IST 2026","passed","Thu Mar 26 21:47:40 IST 2026","All Login Scenarions","kajal.spec.js","",""
+"","2669","Login To Application With Valid Credentials","chromium","Thu Mar 26 21:47:38 IST 2026","passed","Thu Mar 26 21:47:40 IST 2026","All Login Scenarions","LoginTest.spec.js","",""

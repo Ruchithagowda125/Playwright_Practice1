@@ -1,0 +1,43 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6] [cursor=pointer]:
+        - img "logo" [ref=e7]
+        - heading "Learn Automation Courses" [level=1] [ref=e8]
+      - generic [ref=e9]:
+        - button "Cart" [ref=e10] [cursor=pointer]
+        - generic [ref=e11]: Manage
+        - img "menu" [ref=e12] [cursor=pointer]
+        - generic [ref=e13]:
+          - generic [ref=e14]:
+            - text: Learn Automation Courses
+            - img "delete" [ref=e15] [cursor=pointer]
+          - generic [ref=e16]:
+            - link "Home" [ref=e17] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e18]: Home
+            - link "Practise" [ref=e19] [cursor=pointer]:
+              - /url: /practise
+              - generic [ref=e20]: Practise
+            - button "Sign out" [ref=e21] [cursor=pointer]
+  - generic [ref=e27]:
+    - generic [ref=e28]:
+      - heading "Learn Automation By Mukesh Otwani" [level=3] [ref=e29]
+      - heading "©2023 All rights reserved" [level=2] [ref=e30]
+    - generic [ref=e31] [cursor=pointer]:
+      - link [ref=e32]:
+        - /url: https://youtube.com/MukeshOtwani
+        - img [ref=e33]
+      - link [ref=e36]:
+        - /url: https://twitter.com/MukeshOtwani
+        - img [ref=e37]
+      - link [ref=e39]:
+        - /url: https://www.linkedin.com/in/mukesh-otwani-93631b99/
+        - img [ref=e40]
+      - link [ref=e42]:
+        - /url: https://www.facebook.com/groups/256655817858291
+        - img [ref=e43]
+```

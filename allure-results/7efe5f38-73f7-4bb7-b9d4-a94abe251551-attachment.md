@@ -1,0 +1,126 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6] [cursor=pointer]:
+        - img "logo" [ref=e7]
+        - heading "Learn Automation Courses" [level=1] [ref=e8]
+      - generic [ref=e9]:
+        - button "Cart" [ref=e10] [cursor=pointer]
+        - generic [ref=e11]: Manage
+        - img "menu" [ref=e12] [cursor=pointer]
+        - generic [ref=e13]:
+          - generic [ref=e14]:
+            - text: Learn Automation Courses
+            - img "delete" [ref=e15] [cursor=pointer]
+          - generic [ref=e16]:
+            - link "Home" [ref=e17] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e18]: Home
+            - link "Practise" [ref=e19] [cursor=pointer]:
+              - /url: /practise
+              - generic [ref=e20]: Practise
+            - button "Sign out" [ref=e21] [cursor=pointer]
+  - generic [ref=e23]:
+    - generic [ref=e24]:
+      - heading "manage course Manage Courses" [level=1] [ref=e25]:
+        - img "manage course" [ref=e26]
+        - text: Manage Courses
+      - generic [ref=e27]:
+        - textbox "Search by course name, instructor name or category" [ref=e28]
+        - combobox [ref=e29]:
+          - option "Name"
+          - option "Instructor Name"
+          - option "Price"
+      - generic [ref=e30]:
+        - button "Delete Courses delete" [ref=e31] [cursor=pointer]:
+          - text: Delete Courses
+          - img "delete" [ref=e32]
+        - button "Activate Courses activate" [ref=e33] [cursor=pointer]:
+          - text: Activate Courses
+          - img "activate" [ref=e34]
+        - button "Deactivate Courses deactivate" [ref=e35] [cursor=pointer]:
+          - text: Deactivate Courses
+          - img "deactivate" [ref=e36]
+        - button "Add New Course add" [active] [ref=e37] [cursor=pointer]:
+          - text: Add New Course
+          - img "add" [ref=e38]
+    - table [ref=e40]:
+      - rowgroup [ref=e41]:
+        - row "Course Name Course Price Instructor Name Start Date End Date Active Category Enroll Count Thumbnail Download Delete" [ref=e42]:
+          - columnheader [ref=e43]
+          - columnheader "Course Name" [ref=e44]
+          - columnheader "Course Price" [ref=e45]
+          - columnheader "Instructor Name" [ref=e46]
+          - columnheader "Start Date" [ref=e47]
+          - columnheader "End Date" [ref=e48]
+          - columnheader "Active" [ref=e49]
+          - columnheader "Category" [ref=e50]
+          - columnheader "Enroll Count" [ref=e51]
+          - columnheader "Thumbnail" [ref=e52]
+          - columnheader "Download" [ref=e53]
+          - columnheader "Delete" [ref=e54]
+      - rowgroup [ref=e55]:
+        - row "Playwright Automation_1774869817439 ₹2500 Mukesh Otwani 3/31/2026 3/31/2026 activate Java 0 thumbnail download Delete delete" [ref=e56]:
+          - cell [ref=e57]:
+            - checkbox [ref=e59]
+          - cell "Playwright Automation_1774869817439" [ref=e60]
+          - cell "₹2500" [ref=e61]:
+            - generic [ref=e62]: ₹2500
+          - cell "Mukesh Otwani" [ref=e63]
+          - cell "3/31/2026" [ref=e64]
+          - cell "3/31/2026" [ref=e65]
+          - cell "activate" [ref=e66]:
+            - img "activate" [ref=e67]
+          - cell "Java" [ref=e68]
+          - cell "0" [ref=e69]
+          - cell "thumbnail" [ref=e70]:
+            - img "thumbnail" [ref=e71]
+          - cell "download" [ref=e72]:
+            - link "download" [ref=e73] [cursor=pointer]:
+              - /url: https://learn-automation.onrender.com/api/course/thumbnail/69ca5d3b733429e267387635
+              - img "download" [ref=e74]
+          - cell "Delete delete" [ref=e75]:
+            - button "Delete delete" [ref=e76] [cursor=pointer]:
+              - text: Delete
+              - img "delete" [ref=e77]
+        - row "Selenium For Web Automation ₹1500 Mukesh Otwani 2/17/2025 3/17/2025 activate None 0 thumbnail download" [ref=e78]:
+          - cell [ref=e79]
+          - cell "Selenium For Web Automation" [ref=e80]
+          - cell "₹1500" [ref=e81]:
+            - generic [ref=e82]: ₹1500
+          - cell "Mukesh Otwani" [ref=e83]
+          - cell "2/17/2025" [ref=e84]
+          - cell "3/17/2025" [ref=e85]
+          - cell "activate" [ref=e86]:
+            - img "activate" [ref=e87]
+          - cell "None" [ref=e88]
+          - cell "0" [ref=e89]
+          - cell "thumbnail" [ref=e90]:
+            - img "thumbnail" [ref=e91]
+          - cell "download" [ref=e92]:
+            - link "download" [ref=e93] [cursor=pointer]:
+              - /url: https://learn-automation.onrender.com/api/course/thumbnail/67b2abd3289e9e7395cbd866
+              - img "download" [ref=e94]
+          - cell [ref=e95]
+    - button "Load More" [ref=e96] [cursor=pointer]
+  - generic [ref=e98]:
+    - generic [ref=e99]:
+      - heading "Learn Automation By Mukesh Otwani" [level=3] [ref=e100]
+      - heading "©2023 All rights reserved" [level=2] [ref=e101]
+    - generic [ref=e102] [cursor=pointer]:
+      - link [ref=e103]:
+        - /url: https://youtube.com/MukeshOtwani
+        - img [ref=e104]
+      - link [ref=e107]:
+        - /url: https://twitter.com/MukeshOtwani
+        - img [ref=e108]
+      - link [ref=e110]:
+        - /url: https://www.linkedin.com/in/mukesh-otwani-93631b99/
+        - img [ref=e111]
+      - link [ref=e113]:
+        - /url: https://www.facebook.com/groups/256655817858291
+        - img [ref=e114]
+```
